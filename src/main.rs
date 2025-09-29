@@ -2,8 +2,16 @@ use std::io;
 
 fn main() {
     println!("Welcome to the caesar cypher");
-
+    
+    user_input();
     shift()
+}
+
+fn user_input(){
+    println!("Enter the string you would like to encrypt");
+    
+    let mut input = String::new();
+    io::stdin().read_line(&mut input).expect("Failed to read line");
 }
 
 fn shift() {
