@@ -14,7 +14,7 @@ fn user_input(){
     io::stdin().read_line(&mut input).expect("Failed to read line");
 }
 
-fn shift() {
+fn shift() { #function to shift characters
     let mut shift = String::new();
 
     io::stdin().read_line(&mut shift).expect("Failed to read line");
